@@ -40,7 +40,7 @@ function App(): React.JSX.Element {
 
   return (
     <div style={{ padding: '20px', textAlign: 'left' }}>
-      <h1>💡 React + TS 기반 To-Do 리스트 (조립형)</h1>
+      <h1>💡 React 버셀 배포</h1>
 
       <form onSubmit={handleAddTodo}>
         <input
