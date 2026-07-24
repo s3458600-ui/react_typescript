@@ -40,8 +40,8 @@ function App(): React.JSX.Element {
 
   return (
     <div style={{ padding: '20px', textAlign: 'left' }}>
-      <h1>💡 React 버셀 배포</h1>
-
+      <h2>💡 React 버셀 배포</h2>
+      <p>- React와 Typescript를 적용한 페이지입니다.</p>
       <form onSubmit={handleAddTodo}>
         <input
           type="text"
@@ -49,7 +49,7 @@ function App(): React.JSX.Element {
           onChange={(e: React.ChangeEvent<HTMLInputElement>) => setInputText(e.target.value)}
           placeholder="할 일을 입력하세요"
           required
-        />
+        />&nbsp;
         <button type="submit">추가</button>
       </form>
 
